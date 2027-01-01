@@ -1,8 +1,8 @@
-# 🎵 Dizoxify
+#  Dizoxify
 
 A small, fast Android music player with a Spotify-inspired dark UI. Built for speed and listening together with friends — no accounts or sign-ups required.
 
-## ✨ Features
+##  Features
 
 - **OLED Dark UI:** Near-black interface (`#111111` / `#121212`) with Spotify-inspired green accents (`#1ED760`).
 - **Synced Lyrics:** Follow along with synchronized song lyrics.
@@ -14,7 +14,7 @@ A small, fast Android music player with a Spotify-inspired dark UI. Built for sp
 - **Optimized Builds:** R8-minified and Baseline-Profiled release builds.
 - **Lightweight APK:** Approximately 48 MB for `arm64-v8a`.
 
-## 📲 Installation
+##  Installation
 
 1. Visit the project's **[Releases](https://github.com/W-Divy/dizoxify/releases)** page.
 2. Download `app-prod-arm64-v8a-release.apk` or the universal APK.
@@ -22,7 +22,7 @@ A small, fast Android music player with a Spotify-inspired dark UI. Built for sp
 4. Install Dizoxify.
 5. Choose a display name and start listening!
 
-## 🎧 Import Spotify Playlists
+##  Import Spotify Playlists
 
 Dizoxify supports importing Spotify playlists while giving you control over song matching.
 
@@ -43,7 +43,7 @@ Dizoxify supports importing Spotify playlists while giving you control over song
 
 Your playlist is now in your Dizoxify library.
 
-## 👥 Listen Together (Jam)
+##  Listen Together (Jam)
 
 Enjoy music with friends without requiring everyone to create an account.
 
@@ -54,7 +54,7 @@ Enjoy music with friends without requiring everyone to create an account.
 
 That's it. No registration required.
 
-## 🛠️ Build from Source
+##  Build from Source
 
 ### Requirements
 
@@ -78,7 +78,7 @@ cd dizoxify
 
 The release APK will be generated inside the app's build output directory.
 
-## 🙌 Credits
+##  Credits
 
 Dizoxify is a fork of **[BitChord](https://github.com/W-Divy/dizoxify)** (GPL-3.0).
 
@@ -93,7 +93,7 @@ Dizoxify adds and extends:
 - Extended listening Recap.
 - Search ranking improvements.
 
-## 📄 License
+##  License
 
 Dizoxify is licensed under the **GNU General Public License v3.0 (GPL-3.0)**.
 
