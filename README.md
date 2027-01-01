@@ -1,6 +1,6 @@
 #  Dizoxify
 
-A small, fast Android music player with a Spotify-inspired dark UI. Built for speed and listening together with friends — no accounts or sign-ups required.
+A small, fast Android music player with a Spotify-inspired dark UI. NOTE: hardcoded for Hollywood recommendations 
 
 ##  Features
 
